@@ -278,30 +278,73 @@
 
 
 
-const myForm = document.querySelector('#my-form');
-const nameInput = document.querySelector('#name');
-const emailInput = document.querySelector('#email');
-const msg = document.querySelector('.msg');
-const userList = document.querySelector('#users');
+// const myForm = document.querySelector('#my-form');
+// const nameInput = document.querySelector('#name');
+// const emailInput = document.querySelector('#email');
+// const msg = document.querySelector('.msg');
+// const userList = document.querySelector('#users');
 
-myForm.addEventListener('submit', onSubmit);
+// myForm.addEventListener('submit', onSubmit);
 
-function onSubmit(s){
-    s.preventDefault();
+// function onSubmit(s){
+//     s.preventDefault();
 
-    if(nameInput.value === '' || emailInput.value === ''){
-        msg.classList.add('error');
-        msg.innerHTML = 'Please FILL ALL FIELDS';
+//     if(nameInput.value === '' || emailInput.value === ''){
+//         msg.classList.add('error');
+//         msg.innerHTML = 'Please FILL ALL FIELDS';
 
-        setTimeout(()=> msg.remove(), 4000);
-    } else{
-    const li = document.createElement('li');
-    li.appendChild(document.createTextNode(`${nameInput.value} : ${emailInput.value}`));
+//         setTimeout(()=> msg.remove(), 4000);
+//     } else{
+//     const li = document.createElement('li');
+//     li.appendChild(document.createTextNode(`${nameInput.value} : ${emailInput.value}`));
 
-    userList.appendChild(li);
+//     userList.appendChild(li);
 
-    // clear fields for new data
-    nameInput.value = '';
-    emailInput.value = '';
+//     // clear fields for new data
+//     nameInput.value = '';
+//     emailInput.value = '';
+//     }
+// }
+
+
+
+// For Loop --> Repeat a code for a limited amount of times
+// for (let u = 4; u <= 16; u+=3){
+//     console.log(u);
+// }
+// for(let r = 2; r <= 22; r++){
+
+//     if(r == 15){
+//         break;
+//     }
+//     else{
+//         console.log(r);
+//     }
+// }
+
+
+// for (let j = 0; j<7; j++){
+//     console.log(`The current value of j is: ${j}.`)
+//     for (let k = 1; k<8; k++){
+//         console.log(`k: ${k}`);
+//     }
+//     console.log("------------")
+// }
+
+
+// for (let q = 0; q < 101; q++){
+//     for (let p = 0; p < 101; p++){
+//         console.log(`${q} x ${p} = ${q * p}`)
+//     }
+//     console.log("------------");
+// }
+
+const myInventory =[["Item: Computers","Price: $2000","Inventory: 17"],["Item: Speakers","Price: $400","Inventory: 21"],["Item: Headphones","Price: $200","Inventory: 56"],["Item: Hard-disks","Price: $10","Inventory: 36"],["Item: Wireless Keyboard","Price: $21","Inventory: 43"],["Item: Mouse","Price: $5","Inventory: 28"],["Item: Router","Price: $250","Inventory: 32"],["Item: Fans","Price: $32","Inventory: 12"],["Item: Flash-disk","Price: $11","Inventory: 432"],["Item: Drones","Price: $543","Inventory: 102"]];
+for (let d = 0; d < myInventory.length; d++){
+    if (d > 0){
+        console.log("------------");
+    }
+    for (let f = 0; f < myInventory[d].length; f++){
+    console.log(myInventory[d][f]);
     }
 }
